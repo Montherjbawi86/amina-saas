@@ -12,7 +12,6 @@ runOnSave = false
 gatherUsageStats = false
 
 [client]
-caching = true
 showErrorDetails = true
 toolbarMode = "minimal"
 

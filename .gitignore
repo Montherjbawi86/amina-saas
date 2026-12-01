@@ -77,3 +77,4 @@ node_modules/
 # ============ MACOS ============
 Thumbs.db
 Desktop.ini
+*.pyc
