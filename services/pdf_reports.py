@@ -683,7 +683,7 @@ if __name__ == "__main__":
 
     patient = {
         "full_name": "فاطمة أحمد محمد",
-        "phone": "+9647701234567",
+        "phone": "+9637701234567",
         "date_of_birth": "1995-03-15",
         "blood_type": "O+",
         "gravida": 2, "para": 1,

@@ -334,7 +334,7 @@ def _render_signup_form():
         with c2:
             phone = st.text_input(
                 "📞 هاتف العيادة",
-                placeholder="+964 770...",
+                placeholder="+963 770...",
                 key="signup_phone"
             )
 
@@ -435,7 +435,7 @@ def _render_footer():
             © 2026 أمينة SaaS
         </div>
         <div style="opacity:0.7;">
-            صُنع بـ 💚 في العراق · كل الحقوق محفوظة
+            صُنع بـ 💚 في سوريا · كل الحقوق محفوظة
         </div>
     </div>
     """, unsafe_allow_html=True)

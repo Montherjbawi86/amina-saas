@@ -561,7 +561,7 @@ if __name__ == "__main__":
 
     patient = {
         "full_name": "فاطمة أحمد محمد",
-        "phone": "+9647701234567",
+        "phone": "+9637701234567",
         "national_id": "972598723",
         "date_of_birth": "1995-03-15",
         "blood_type": "AB+",
@@ -580,7 +580,7 @@ if __name__ == "__main__":
 
     clinic = {
         "name": "عيادة النور للنساء والولادة",
-        "phone": "+964 770 000 0000",
+        "phone": "+963 770 000 0000",
     }
 
     pdf = generate_certificate_pdf(patient, visits, clinic, "أمينة محمد")

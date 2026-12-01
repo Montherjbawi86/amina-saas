@@ -2018,8 +2018,8 @@ def footer_landing():
         </div>
         <div style="display:flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; margin-bottom: 0.75rem;">
             <span>📧 info@amina-saas.com</span>
-            <span>🌍 العراق</span>
-            <span>📱 +964 770 000 0000</span>
+            <span>🌍 سوريا</span>
+            <span>📱 +963 770 000 0000</span>
         </div>
         <div style="font-size: 0.75rem; opacity: 0.7;">
             © 2026 أمينة SaaS · كل الحقوق محفوظة

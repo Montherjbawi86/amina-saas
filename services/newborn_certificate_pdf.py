@@ -582,7 +582,7 @@ if __name__ == "__main__":
 
     clinic = {
         "name": "عيادة النور للنساء والولادة",
-        "phone": "+964 770 000 0000",
+        "phone": "+963 770 000 0000",
     }
 
     pdf = generate_birth_certificate(newborn, mother, clinic, "أمينة محمد")

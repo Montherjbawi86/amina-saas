@@ -152,12 +152,12 @@ def _normalize_phone(phone):
     # Remove leading 00
     if p.startswith("00"):
         p = p[2:]
-    # Iraq default: if starts with 0, add 964
+    # Iraq default: if starts with 0, add "963"
     if p.startswith("0"):
-        p = "964" + p[1:]
-    # If no country code and short, add 964
+        p = "963" + p[1:]
+    # If no country code and short, add "963"
     if len(p) < 10:
-        p = "964" + p
+        p = "963" + p
     return p
 
 

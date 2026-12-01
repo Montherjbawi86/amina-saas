@@ -166,7 +166,7 @@ if __name__ == "__main__":
             patient = {
                 "id": "test-patient-id",
                 "full_name": "اختبار",
-                "phone": "+964...",
+                "phone": "+963...",
                 "lmp": "2026-08-04",
                 "edd": "2027-05-11",
             }

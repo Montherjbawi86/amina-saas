@@ -510,7 +510,7 @@ def _render_new(clinic):
         c1, c2 = st.columns(2)
         with c1:
             full_name = st.text_input("الاسم الكامل *")
-            phone = st.text_input("الهاتف *", placeholder="+964...")
+            phone = st.text_input("الهاتف *", placeholder="+963...")
         with c2:
             national_id = st.text_input("الرقم الوطني")
             blood_type = st.selectbox("فصيلة الدم", ["", "A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"])

@@ -431,14 +431,14 @@ if __name__ == "__main__":
 
     patient = {
         "full_name": "فاطمة أحمد محمد",
-        "phone": "+9647701234567",
+        "phone": "+9637701234567",
         "date_of_birth": "1995-03-15",
         "blood_type": "O+",
     }
 
     clinic = {
         "name": "عيادة النور للنساء والولادة",
-        "phone": "+964 770 000 0000",
+        "phone": "+963 770 000 0000",
     }
 
     pdf_bytes = generate_prescription_pdf(prescription, patient, clinic, "أمينة محمد")
